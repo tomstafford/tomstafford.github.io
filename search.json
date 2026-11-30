@@ -1293,5 +1293,12 @@
     "title": "News",
     "section": "",
     "text": "Loading posts from Mastodon…"
+  },
+  {
+    "objectID": "papers.html#new-book",
+    "href": "papers.html#new-book",
+    "title": "Papers",
+    "section": "New book!",
+    "text": "New book!\n\nVlachos & Stafford (2027). Let’s Talk About Facts: Trust, Collaboration and Fact-Checking in the Era of Large Language Models. Cambridge University Press."
   }
 ]
