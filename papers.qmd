@@ -8,6 +8,10 @@ title: "Papers"
 
 --------------------
 
+## New book!
+
+- Vlachos & Stafford (2027). *Let’s Talk About Facts: Trust, Collaboration and Fact-Checking in the Era of Large Language Models*. Cambridge University Press.
+
 
 ## Decision making & reasoning
 
