@@ -11,6 +11,7 @@ title: "Papers"
 ## New book!
 
 - Vlachos & Stafford (2027). *Let’s Talk About Facts: Trust, Collaboration and Fact-Checking in the Era of Large Language Models*. Cambridge University Press.
+    - Our information environment is changing fast, and fact-checking needs to keep up. Language models may have absorbed all the world’s written knowledge, but it is intrinsic to their design that they sometimes confidently endorse errors. At the same time, too much of how they work is kept hidden. Many people are deeply concerned about potential negative effects of AI on what we believe and our relationship to the truth. We believe there are also opportunities to create AI with positive effects – supporting better informed individuals and more constructive dialogue in all parts of society. To support this, the book examines the fundamentals of how language models work, as well as at the human psychology of reasoning, belief and trust. It shows how designing for better conversations can help the more effective sharing of facts, and looks at how a new generation of AIs is being built which encourages constructive conversations among groups seeking to get to the bottom of difficult and divisive issues.
 
 
 ## Decision making & reasoning
