@@ -5,7 +5,7 @@ title: "Talks"
 # Coming up
 
 - 11th December: **Demand Management: funder perspectives** at CoARA UK National Chapter meeting 
-  - [slides](https://docs.google.com/presentation/d/1uk7u2yPAuGoVIpf8CDzWJD2biYMb9U-LkMIpvHONy70/edit?usp=sharing), [PDF](2026-12-11coara_tomstafford.pdf)
+  - [slides](https://docs.google.com/presentation/d/1uk7u2yPAuGoVIpf8CDzWJD2biYMb9U-LkMIpvHONy70/edit?usp=sharing), [PDF](docs/2026-12-11coara_tomstafford.pdf)
   
 
 # Past talks
