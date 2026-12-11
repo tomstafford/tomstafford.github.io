@@ -4,13 +4,16 @@ title: "Talks"
 
 # Coming up
 
-- 2nd November: **The INFLECTION project** at RoRI Consortium Meeting, Barcelona, Spain
-  - [slides](https://docs.google.com/presentation/d/1xOBRTwJMXmjy7TXWi8QbkF7y4u00CSDSHFGSpaVGrNE/edit?usp=sharing), [PDF](2026-11-02INFLECTIONbarcelona.pdf)
+- 11th December: **Demand Management: funder perspectives** at CoARA UK National Chapter meeting 
+  - [slides](https://docs.google.com/presentation/d/1uk7u2yPAuGoVIpf8CDzWJD2biYMb9U-LkMIpvHONy70/edit?usp=sharing), [PDF](2026-12-11coara_tomstafford.pdf)
   
 
 # Past talks
 
 ## 2026
+
+- 2nd November: **The INFLECTION project** at RoRI Consortium Meeting, Barcelona, Spain
+  - [slides](https://docs.google.com/presentation/d/1xOBRTwJMXmjy7TXWi8QbkF7y4u00CSDSHFGSpaVGrNE/edit?usp=sharing), [PDF](2026-11-02INFLECTIONbarcelona.pdf)
 
 - 23rd October: **Distributed Peer Review** at Small Symposium on UKRI Peer Review Analyses
   - [slides](https://docs.google.com/presentation/d/1Q_DG_PMJJnC0HOgvYC7AcGr6uQVD2CkgCIBLlawGHoQ/edit?usp=sharing), [PDF](docs/2026-10-23ukri.pdf)
