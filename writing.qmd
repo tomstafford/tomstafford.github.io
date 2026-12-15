@@ -17,7 +17,7 @@ Coming in 2027! Published by [Cambridge University Press](https://www.cambridge.
 
 # Mindhacks
 
-![](images/mindhacks.jpeg){width="25%"}
+![](images/mindhacks.jpeg){width="60%"}
 
 [The DIY book for cognitive science](http://mindhacks.com/book). 100 things you can try at home which will teach you how the mind works.
 
@@ -28,7 +28,7 @@ Coming in 2027! Published by [Cambridge University Press](https://www.cambridge.
 
 # For argument's sake: evidence that reason can change minds
 
-![](images/fas_small.jpg){width="25%"}
+![](images/fas_small.jpg){width="60%"}
 
 Are we irrational creatures, swayed by emotion and entrenched biases? Modern psychology and neuroscience are often reported as showing that we can't overcome our prejudices and selfish motivations. In this long essay (short ebook) I challenge this view. Re-analysing classic experiments on persuasion, as well as summarising more recent research into how arguments change minds, I show that the evidence is that persuasion by reason alone can be a powerful force.
 
